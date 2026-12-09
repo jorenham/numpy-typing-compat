@@ -94,6 +94,8 @@ The following low-level boolean version constants are available:
 | `NUMPY_GE_2_2` | `numpy >= 2.2` |
 | `NUMPY_GE_2_3` | `numpy >= 2.3` |
 | `NUMPY_GE_2_4` | `numpy >= 2.4` |
+| `NUMPY_GE_2_5` | `numpy >= 2.5` |
+| `NUMPY_GE_2_6` | `numpy >= 2.6` |
 
 Each constant is typed as `Literal[True]` or `Literal[False]` depending on your NumPy
 version, so that static type-checkers are able to understand the NumPy version being

@@ -322,7 +322,11 @@ PROJECTS = [
         py_range=(Version(3, 11), Version(3, 15)),
     ),
     Project(
-        np_range=(Version(2, 5, "rc1"), Version(2, 6)),
+        np_range=(Version(2, 5), Version(2, 6)),
+        py_range=(Version(3, 12), Version(3, 16)),
+    ),
+    Project(
+        np_range=(Version(2, 6, "rc1"), Version(2, 7)),
         py_range=(Version(3, 12), Version(3, 16)),
     ),
 ]
